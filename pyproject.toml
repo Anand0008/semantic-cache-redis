@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-cache-redis"
+version = "0.1.0"
+description = "Embedding-keyed cache wrapper — Redis-backed in production, dict-backed in tests."
+requires-python = ">=3.10"
+authors = [
+  { name = "Anand Wankhade" }
+]
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
